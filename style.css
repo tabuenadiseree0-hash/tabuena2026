@@ -1,0 +1,113 @@
+/* Panda Theme - Crisp White, Jet Black, & Bamboo Green */
+body {
+    font-family: "Times New Roman", Georgia, serif;
+    margin: 25px auto;
+    max-width: 800px;
+    padding: 25px;
+    background-color: #f4f7f2; /* Soft bamboo-tinted white */
+    color: #1a1a1a;            /* Panda fur black */
+    line-height: 1.6;
+    border: 3px solid #1a1a1a;
+    border-radius: 20px;
+    box-shadow: 0 6px 0 #1a1a1a;
+}
+
+/* Main Headings */
+h2 {
+    text-align: center;
+    background-color: #1a1a1a; /* Panda black header bar */
+    color: #ffffff;            /* Pure white text */
+    padding: 10px 16px;
+    border-radius: 25px;
+    border-bottom: 4px solid #6a994e; /* Bamboo green accent */
+    letter-spacing: 0.5px;
+}
+
+/* Left-aligned Section Title */
+.section-title {
+    text-align: left;
+    background-color: transparent;
+    color: #1a1a1a;
+    border-bottom: 3px solid #6a994e;
+    border-radius: 0;
+    padding-left: 5px;
+    margin-top: 25px;
+}
+
+/* Navigation Bar & Panda Pill Buttons */
+nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    border: 2px solid #1a1a1a;
+    border-radius: 20px;       /* Rounded like panda ears */
+    padding: 6px 14px;
+    margin: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect: Flips to Panda Black with Bamboo Green Border */
+nav a:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-color: #6a994e;
+    transform: translateY(-2px);
+}
+
+/* Exercise Titles List */
+h4 {
+    background-color: #ffffff;
+    border: 2px solid #1a1a1a;
+    border-left: 8px solid #6a994e; /* Bamboo stalk accent */
+    border-radius: 12px;
+    padding: 9px 14px;
+    margin: 10px 0;
+    color: #1a1a1a;
+}
+
+/* Reflection Section */
+.reflection {
+    text-align: center;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 14px;
+    text-align: justify;
+    background-color: #ffffff;
+    padding: 18px;
+    border: 2px solid #1a1a1a;
+    border-radius: 16px;
+    color: #1a1a1a;
+}
+
+/* Footer Styling */
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+footer a {
+    color: #a7c957; /* Fresh bamboo green link */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
